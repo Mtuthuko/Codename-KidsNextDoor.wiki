@@ -1,0 +1,2 @@
+Welcome to the Codename-KidsNextDoor wiki!
+[![Coverage Status](https://coveralls.io/repos/github/Mtuthuko/Codename-KidsNextDoor/badge.svg?branch=master)](https://coveralls.io/github/Mtuthuko/Codename-KidsNextDoor?branch=master)
