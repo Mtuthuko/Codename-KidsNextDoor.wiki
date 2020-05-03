@@ -15,3 +15,10 @@ The state diagram below shows different states of the venue's avaliability relat
 ### 4. Deployment Diagram 
 The deployment diagram shows the distribution of the system in 3 different devices. 
 ![Deployment Diagram](https://www.lucidchart.com/publicSegments/view/45ca8275-9413-410e-8431-353349a5d8e5/image.jpeg)
+
+### 5. Activity Diagram(s)
+The activity diagram below shows how an exam is scheduled. 
+![Activity Diagram](https://www.lucidchart.com/publicSegments/view/3798bca2-ff6c-4426-9a8a-82fd796046df/image.jpeg)
+
+### 6. 
+(https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1cdDqA0pkyn6Qh5c0M6VnC20tHqLcKfoV)
