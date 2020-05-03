@@ -1,2 +1,2 @@
 # Componet Diagram 
-![Componet Diagram](https://www.lucidchart.com/documents/view/bbcb143b-4399-4242-bd50-0e313533a692)
+![Componet Diagram](https://www.lucidchart.com/publicSegments/view/5ef19fe0-29fa-4713-bdde-8ab1741729d0/image.jpeg)
