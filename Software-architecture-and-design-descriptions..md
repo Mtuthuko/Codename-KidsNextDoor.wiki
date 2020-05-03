@@ -4,3 +4,7 @@ Here, we are going to have mainly daigrams and short descriptions on what they a
 ### 1. Component Diagram 
 The diagram below describes the different components that interacts with the system. Web browser interacts with the exam schedule through an interface.  Web browser does not directly interact with the database. 
 ![Componet Diagram](https://www.lucidchart.com/publicSegments/view/b463c86b-140e-4728-9dbd-c7cb88c0b3c3/image.jpeg)
+
+### 2. State Diagram(s)
+The state diagram below shows different states of the venue's avaliability relative to its capacity.
+![State Diagram](https://www.lucidchart.com/publicSegments/view/d1f92140-5f40-4bdc-98b0-c69dcd89773b/image.jpeg)
