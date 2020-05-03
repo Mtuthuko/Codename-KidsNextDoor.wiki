@@ -21,4 +21,4 @@ The activity diagram below shows how an exam is scheduled.
 ![Activity Diagram](https://www.lucidchart.com/publicSegments/view/3798bca2-ff6c-4426-9a8a-82fd796046df/image.jpeg)
 
 ### 6. 
-(https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1cdDqA0pkyn6Qh5c0M6VnC20tHqLcKfoV)
+![](https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1cdDqA0pkyn6Qh5c0M6VnC20tHqLcKfoV)
