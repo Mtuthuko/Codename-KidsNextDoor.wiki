@@ -1,6 +1,6 @@
 Below is reference of our daily scrum.
 
-![](https://imgur.com/QE7Mvw4) 
+![](https://imagizer.imageshack.com/img922/5469/vowQIP.jpg) 
 ![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5214%5B8099%5D.PNG)
 ![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5216%5B8101%5D.PNG)
 ![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5230%5B8103%5D.PNG)
