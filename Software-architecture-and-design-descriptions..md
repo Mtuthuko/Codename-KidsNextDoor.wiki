@@ -30,5 +30,5 @@ This sequence diagram a sequence of events on how an exam is scheduled.
 
 ### 7. Use Case Diagram
 The use case diagram below shows the system features identified so far. 
-![USe Case Diagram](https://www.lucidchart.com/publicSegments/view/111ccebc-544a-4f4b-a952-5ebce110a6ff/image.jpeg)
+![USe Case Diagram](https://www.lucidchart.com/publicSegments/view/a2bd0d2c-5432-42b6-bbb4-4e4f73c1ca2b/image.jpeg)
 
