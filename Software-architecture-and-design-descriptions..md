@@ -10,7 +10,8 @@ The state diagram below shows different states of the venue's avaliability relat
 ![State Diagram](https://www.lucidchart.com/publicSegments/view/d1f92140-5f40-4bdc-98b0-c69dcd89773b/image.jpeg)
 
 ### 3. Class Diagram and ERD 
-
+The Class Diagram below shows the raltionship between classes, attributes and their methods or operations.
+![Class Diagram](https://www.lucidchart.com/publicSegments/view/9672c0ca-86e7-4291-b491-23ad30ed3ba6/image.jpeg)
 
 The ERD shows the relationship between the entities and their attributes.
 ![ERD](https://www.lucidchart.com/publicSegments/view/34e67115-195e-4f3b-b5a9-c7ba15619ef8/image.jpeg)
