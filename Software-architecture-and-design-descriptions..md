@@ -13,7 +13,7 @@ The state diagram below shows different states of the venue's avaliability relat
 
 
 The ERD shows the relationship between the entities and their attributes.
-![ERD](https://www.lucidchart.com/publicSegments/view/ced63333-fd45-406c-b86d-e6cc7a0faf2a/image.jpeg)
+![ERD](https://www.lucidchart.com/publicSegments/view/f812ae4a-45e8-4619-8fab-98a43bde38d8/image.jpeg)
 
 
 ### 4. Deployment Diagram 
