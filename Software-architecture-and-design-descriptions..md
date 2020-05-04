@@ -23,3 +23,7 @@ The activity diagram below shows how an exam is scheduled.
 ### 6. Sequence Diagram(s)
 This sequence diagram a sequence of events on how an exam is scheduled.
 ![Sequence Diagram](https://www.lucidchart.com/publicSegments/view/d3612ed5-e518-4d09-b64e-cfe6e64c8309/image.jpeg)
+
+### 7. Use Case Diagram
+The use case diagram below shows the system features identified so far. 
+![USe Case Diagram](https://www.lucidchart.com/publicSegments/view/111ccebc-544a-4f4b-a952-5ebce110a6ff/image.jpeg)
