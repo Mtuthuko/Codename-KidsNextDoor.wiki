@@ -22,4 +22,4 @@ The activity diagram below shows how an exam is scheduled.
 
 ### 6. Sequence Diagram(s)
 This sequence diagram a sequence of events on how an exam is scheduled.
-![Sequence Diagram](https://www.lucidchart.com/publicSegments/view/e867c692-1a35-4e58-b493-224765e9eaef/image.pdfg)
+![Sequence Diagram](https://www.lucidchart.com/publicSegments/view/d3612ed5-e518-4d09-b64e-cfe6e64c8309/image.jpeg)
