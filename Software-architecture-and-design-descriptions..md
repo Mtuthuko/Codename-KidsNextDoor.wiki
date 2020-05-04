@@ -9,7 +9,11 @@ The diagram below describes the different components that interacts with the sys
 The state diagram below shows different states of the venue's avaliability relative to its capacity.
 ![State Diagram](https://www.lucidchart.com/publicSegments/view/d1f92140-5f40-4bdc-98b0-c69dcd89773b/image.jpeg)
 
-### 3. Class Diagram
+### 3. Class Diagram and ERD 
+
+
+The ERD shows the relationship between the entities and their attributes.
+![ERD](https://www.lucidchart.com/publicSegments/view/ced63333-fd45-406c-b86d-e6cc7a0faf2a/image.jpeg)
 
 
 ### 4. Deployment Diagram 
@@ -27,3 +31,4 @@ This sequence diagram a sequence of events on how an exam is scheduled.
 ### 7. Use Case Diagram
 The use case diagram below shows the system features identified so far. 
 ![USe Case Diagram](https://www.lucidchart.com/publicSegments/view/111ccebc-544a-4f4b-a952-5ebce110a6ff/image.jpeg)
+
