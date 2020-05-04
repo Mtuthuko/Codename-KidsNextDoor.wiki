@@ -1,7 +1,9 @@
 Below is reference of our daily scrum.
 
 ![](https://imagizer.imageshack.com/img922/5469/vowQIP.jpg) 
-![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5214%5B8099%5D.PNG)
-![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5216%5B8101%5D.PNG)
-![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5230%5B8103%5D.PNG)
-![](https://github.com/Mtuthuko/Codename-KidsNextDoor/blob/master/IMG-5232%5B8105%5D.PNG)
+![](https://imagizer.imageshack.com/img924/1619/QKEWGH.jpg)
+![](https://imagizer.imageshack.com/img922/7158/yiWupy.jpg)
+![](https://imagizer.imageshack.com/img922/5452/1WxxoF.jpg)
+![](https://imagizer.imageshack.com/img923/7008/63Cc6z.jpg)
+![](https://imagizer.imageshack.com/img922/1834/HbE6He.jpg)
+![](https://imagizer.imageshack.com/img924/1320/bbxiHC.jpg)
