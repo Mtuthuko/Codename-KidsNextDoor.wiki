@@ -1,4 +1,4 @@
-Below is reference of our daily scrum.
+Below is the reference of our daily scrum.
 
 ![](https://imagizer.imageshack.com/img922/5469/vowQIP.jpg) 
 ![](https://imagizer.imageshack.com/img924/1619/QKEWGH.jpg)
