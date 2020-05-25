@@ -7,3 +7,8 @@ Below is the proof of our daily scrum.
 ![](https://imagizer.imageshack.com/img923/7008/63Cc6z.jpg)
 ![](https://imagizer.imageshack.com/img922/1834/HbE6He.jpg)
 ![](https://imagizer.imageshack.com/img924/1320/bbxiHC.jpg)
+
+### Below is the proof of our daily scrum for Sprint 3:
+![](https://imagizer.imageshack.com/img922/8879/6oxEeX.jpg)
+![](https://imagizer.imageshack.com/img922/1604/mqteU2.jpg)
+![](https://imagizer.imageshack.com/img923/7743/0ytF9A.jpg)
