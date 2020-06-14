@@ -43,6 +43,6 @@ The sequence diagram below shows how an exam is booked by school admins.
 
 ##  Scenarios:
 ### 7. Use Case Diagram
-The use case diagram below shows the system features identified so far. 
+The use case diagram below shows the system features identified. 
 ![USe Case Diagram](https://app.lucidchart.com/publicSegments/view/b7956fe3-f7df-451a-b869-fb5f586cca49/image.jpeg)
 
