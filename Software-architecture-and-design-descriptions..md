@@ -29,6 +29,7 @@ The deployment diagram shows the distribution of the system in 3 different devic
 ### 5. Activity Diagram(s)
 The activity diagram below shows how an exam is scheduled. 
 ![Activity Diagram](https://www.lucidchart.com/publicSegments/view/3798bca2-ff6c-4426-9a8a-82fd796046df/image.jpeg)
+![Book and Create an Exam Activity Diagram](https://app.lucidchart.com/documents/view/8f9bb84c-71af-4278-8b03-adc5826d48c3)
 
 ### 6. Sequence Diagram(s)
 This sequence diagram a sequence of events on how an exam is scheduled.
