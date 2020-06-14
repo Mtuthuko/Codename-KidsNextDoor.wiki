@@ -10,8 +10,8 @@ The diagram below describes the different components that interact with the syst
 ##  Logical View:
 
 ### 2. State Diagram(s)
-The state diagram below shows different states of the venue's availability relative to its capacity.
-![State Diagram](https://www.lucidchart.com/publicSegments/view/d1f92140-5f40-4bdc-98b0-c69dcd89773b/image.jpeg)
+The state diagram below shows different states as the clashes are being resolved.
+![State Diagram](https://app.lucidchart.com/publicSegments/view/529f87d5-25cd-41d7-a31b-5f5a16d38401/image.jpeg)
 
 ### 3. Class Diagram and ERD 
 The Class Diagram below shows the relationship between classes, attributes, and methods or operations.
@@ -28,10 +28,10 @@ The activity diagram below shows how an exam is booked and scheduled.
 ![Book and Create an Exam AD](https://app.lucidchart.com/publicSegments/view/a9a5acb5-c274-44a6-bf76-da6289ffb031/image.jpeg)
 
 The activity diagram below shows how EGOs, School Admins, and students view the timetable.
-![View Timetable AD](https://app.lucidchart.com/publicSegments/view/494f4d61-159c-4cb2-a7be-c598683a5ae6/image.jpeg)
+![View Timetable AD](https://app.lucidchart.com/publicSegments/view/2e1f0b3b-41c0-4bcb-a80a-10affcbad339/image.jpeg)
 
 This activity diagram that is shown below, shows how EGOs and School Admins view the exam booking.
-![View Bookings AD](https://app.lucidchart.com/publicSegments/view/643ad59c-5492-4ec3-b8b1-bb1862030aed/image.jpeg)
+![View Bookings AD](https://app.lucidchart.com/publicSegments/view/0f647958-5614-4866-a28d-eac23e70cd37/image.jpeg)
 
 
 ### 6. Sequence Diagram(s)
