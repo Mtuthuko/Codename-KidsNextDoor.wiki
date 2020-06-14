@@ -27,9 +27,15 @@ The deployment diagram shows the distribution of the system in 3 different devic
 
 ##  Process View:
 ### 5. Activity Diagram(s)
-The activity diagram below shows how an exam is scheduled. 
-![Activity Diagram](https://www.lucidchart.com/publicSegments/view/3798bca2-ff6c-4426-9a8a-82fd796046df/image.jpeg)
+The activity diagram below shows how an exam is booked and scheduled. 
 ![Book and Create an Exam Activity Diagram](https://app.lucidchart.com/publicSegments/view/a9a5acb5-c274-44a6-bf76-da6289ffb031/image.jpeg)
+
+The activity diagram below shows how EGOs, School Admins, and students view timetable.
+![View Timetable AD](https://app.lucidchart.com/publicSegments/view/494f4d61-159c-4cb2-a7be-c598683a5ae6/image.jpeg)
+
+This activity diagram that is shown below, shows how EGOs and School Admins view the exam booking.
+![View Bookings AD](https://app.lucidchart.com/publicSegments/view/643ad59c-5492-4ec3-b8b1-bb1862030aed/image.jpeg)
+
 
 ### 6. Sequence Diagram(s)
 This sequence diagram a sequence of events on how an exam is scheduled.
