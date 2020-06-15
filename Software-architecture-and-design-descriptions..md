@@ -15,7 +15,7 @@ The state diagram below shows different states as the clashes are being resolved
 
 ### 3. Class Diagram
 The Class Diagram below shows the relationship between classes, attributes, and methods or operations.
-![Class Diagram](https://app.lucidchart.com/publicSegments/view/2afa74df-8e10-421f-95a9-4488bd80c258/image.jpeg)
+![Class diagram](https://imagizer.imageshack.com/img924/8628/aUKbZJ.jpg)
 
 ##  Physical View:
 ### 4. Deployment Diagram 
