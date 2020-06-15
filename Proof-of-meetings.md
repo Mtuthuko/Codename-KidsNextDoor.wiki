@@ -14,6 +14,4 @@ Below is proof of our daily scrum.
 ![](https://imagizer.imageshack.com/img923/7743/0ytF9A.jpg)
 
 ### Below is proof of the sprint planning, daily scrum, and retrospective for the last sprint.
-https://imagizer.imageshack.com/img923/9682/NbOIPd.png
-https://imagizer.imageshack.com/img923/1269/DT6Yo3.jpg
-https://imagizer.imageshack.com/img923/4863/CRa0hB.png
+[Proof of meetings](https://imagizer.imageshack.com/img923/9682/NbOIPd.png https://imagizer.imageshack.com/img923/1269/DT6Yo3.jpg https://imagizer.imageshack.com/img923/4863/CRa0hB.png)
