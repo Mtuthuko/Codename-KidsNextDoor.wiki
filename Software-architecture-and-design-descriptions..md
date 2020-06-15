@@ -13,7 +13,7 @@ The diagram below describes the different components that interact with the syst
 The state diagram below shows different states as the clashes are being resolved.
 ![State Diagram](https://app.lucidchart.com/publicSegments/view/d2ae7f41-3f23-493f-9415-5c6e1b261ccf/image.jpeg)
 
-### 3. Class Diagram and ERD 
+### 3. Class Diagram
 The Class Diagram below shows the relationship between classes, attributes, and methods or operations.
 ![Class Diagram](https://app.lucidchart.com/publicSegments/view/2afa74df-8e10-421f-95a9-4488bd80c258/image.jpeg)
 
