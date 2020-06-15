@@ -19,11 +19,14 @@ The Class Diagram below shows the relationship between classes and attributes.
 
 ##  Physical View:
 ### 4. Deployment Diagram 
-The deployment diagram shows the distribution of the system in 3 different devices. The MVC architecture pattern was used in deploying the system. We found that using this pattern we could insure separation of concerns and add to our application’s adaptability.
+The deployment diagram shows the distribution of the system in 3 different devices.
+![Deployment Diagram](https://www.lucidchart.com/publicSegments/view/45ca8275-9413-410e-8431-353349a5d8e5/image.jpeg)
+
+The MVC architecture pattern was used in deploying the system. We found that using this pattern we could insure separation of concerns and add to our application’s adaptability.
 
 Our Models and Controllers sit on our server-side of the application and the Views are generated from the server to the Presentation Layer(Client) of the application. 
 ![The visuals of the architecture application used](https://miro.medium.com/max/1400/0*Qf1s2lG86MjX-Zcv.jpg)
-![Deployment Diagram](https://www.lucidchart.com/publicSegments/view/45ca8275-9413-410e-8431-353349a5d8e5/image.jpeg)
+
 
 ##  Process View:
 ### 5. Activity Diagram(s)
